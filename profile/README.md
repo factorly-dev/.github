@@ -8,7 +8,7 @@
 
 # Factorly
 
-[![CLI](https://img.shields.io/badge/factorly-cli%2F-informational)](https://github.com/factorly-dev/factorly-cli/)
+[![CLI](https://img.shields.io/badge/factorly-cli-informational)](https://github.com/factorly-dev/factorly-cli/)
 
 One command. All your tools. Credentials stay out of your agent's hands.  
   
